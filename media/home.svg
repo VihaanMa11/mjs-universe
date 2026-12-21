@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 110" fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <g stroke="#a46b2c" stroke-width="1.3">
+    <circle cx="31" cy="31" r="9" fill="#f4e3cd"/>
+    <path d="M31 17v-4m-7 6-2-3m-3 8-4-2m2 9h-4m6 7-3 2m22-21 2-3"/>
+    <path d="M114 94q6-41-2-57m5 57q6-40-4-57" fill="#e4c191"/>
+    <path d="M112 37q-3-18-22-11 13 0 22 11Zm0 0q-22-11-25 11 11-12 25-11Zm0 0q-15 7-9 22 1-15 9-22Zm0 0q-6-19 13-22-12 8-13 22Zm0 0q5-20 20-6-10-3-20 6Zm0 0q17-10 22 10-8-9-22-10Zm0 0q16 2 16 16-7-12-16-16Z" fill="#f4e3cd"/>
+  </g>
+  <g stroke="#642330" stroke-width="1.7">
+    <path fill="#fef9f1" d="M26 59h81v36H26Z"/>
+    <path fill="#f4e3cd" d="M31 58v-9h70v9M23 57h87l-3 5H26Z"/>
+    <path d="M32 53h69m-65-4v8m6-8v8m48-8v8m6-8v8" stroke-width="1.2"/>
+    <path fill="#fef9f1" d="M46 57V30h40v27Z"/>
+    <path d="M46 36h40" stroke-width="1"/>
+    <path fill="#f4e3cd" d="M42 29q14-3 24-15 10 12 24 15l-3 4H45Z"/>
+    <path d="M43 29h46M66 14V9"/>
+    <path d="M57 29q7-6 9-15 2 9 9 15" stroke="#a46b2c" stroke-width="1.1"/>
+    <path d="M52 57v-9a4 4 0 0 1 8 0v9m1 0V46q0-4 5-7 5 3 5 7v11m1 0v-9a4 4 0 0 1 8 0v9" fill="#e4c191" stroke-width="1.4"/>
+    <path d="M52 54h28m-24-6v9m10-13v13m10-9v9" stroke-width="1"/>
+    <path d="M34 84V72a5 5 0 0 1 10 0v12Zm54 0V72a5 5 0 0 1 10 0v12Z" fill="#f4e3cd"/>
+    <path d="M32 85h14m40 0h14M39 67v17m54-17v17M34 73h10m44 0h10" stroke-width="1.15"/>
+    <path d="M50 91V62h32v29" fill="#fef9f1"/>
+    <path d="M55 91V76c0-4 3-8 6-8 0-2 3-3 5-4 2 1 5 2 5 4 3 0 6 4 6 8v15Z" fill="#f4e3cd"/>
+    <path d="M60 91V75a6 6 0 0 1 12 0v16Z" fill="#e4c191"/>
+    <path d="M60 76h12m-6 0v15M26 91h24m32 0h25" stroke-width="1.2"/>
+    <path fill="#fef9f1" d="M46 95v-4h40v4"/>
+    <path d="M13 95h114M40 99h52" />
+  </g>
+  <g stroke="#a46b2c" stroke-width="1.45" fill="#f4e3cd">
+    <path d="M23 94q-15 0-16-15 12 1 16 15Zm0 0q-10-11-4-23 8 7 4 23Zm0 0q-1-11 10-15-1 12-10 15Zm83 0q-10-1-11-10 9 1 11 10Zm0 0q-6-12 3-19 3 12-3 19Zm0 0q3-10 14-10-5 11-14 10Z"/>
+    <path d="M7 95h3m120 0h3M29 99h7m60 0h7"/>
+  </g>
+</svg>

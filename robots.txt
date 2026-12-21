@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vihaanma11.github.io/mjs-universe/sitemap.xml
