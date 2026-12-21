@@ -1,0 +1,277 @@
+/* Interior pages pair full-bleed photography with a quieter reading surface. */
+.service-page {
+  --veil: 37, 11, 17;
+  --mulberry: #491723;
+  --garnet: #6c2932;
+  --rose: #efe0cc;
+  --parchment: #f7eddf;
+  --edge: #e4d3bc;
+  --body-copy: #544944;
+  --feature-inset: clamp(62px, 6.4vw, 104px);
+}
+.spirit-page {
+  --veil: 32, 13, 35;
+  --mulberry: #31162f;
+  --garnet: #572746;
+  --rose: #ead9d5;
+  --parchment: #f6ebe6;
+  --edge: #e4ccc4;
+  --body-copy: #504247;
+}
+.service-page main {background:#fffcf7;color:var(--body-copy)}
+.service-page body:not(.menu-open) .masthead:not(.scrolled) .branch.current>button {color:var(--gold)}
+.service-page .service-hero :focus-visible,.service-page .paper:not(:has(.contact)) :focus-visible {outline-color:#ffe0a7}
+.service-hero {
+  position:relative; isolation:isolate; overflow:hidden;
+  background:rgb(var(--veil)); color:#fff8e9;
+  min-height:clamp(520px,43.5vw,736px);
+  padding-block:calc(var(--head) + clamp(48px,4.2vw,80px)) clamp(66px,6vw,97px);
+  display:flex; align-items:center;
+}
+.banner-art,.banner-art::after,.banner-art::before {
+  content:""; position:absolute; inset:0; pointer-events:none;
+}
+.banner-art {z-index:-1}
+.banner-art::before {
+  z-index:1;
+  background:linear-gradient(180deg,rgba(22,7,9,.82),rgba(22,7,9,.5) 44%,transparent);
+  height:calc(var(--head) + 116px);
+}
+.banner-art::after {
+  background:linear-gradient(90deg,rgba(var(--veil),.89) 0%,rgba(var(--veil),.76) 27%,rgba(var(--veil),.56) 48%,rgba(var(--veil),.05) 69%,transparent 94%),
+             linear-gradient(0deg,rgba(33,8,14,.32),transparent 37%);
+}
+.banner-image {height:100%; object-position:69% 56%}
+.banner-image.vastu-banner {object-position:69% 66%}
+.banner-image.industry-banner {object-position:72% 56%}
+.banner-image.remote-banner {object-position:76% 57%}
+.banner-image.amethyst-still-life {object-position:78% 50%}
+.banner-image.showroom-banner {object-position:70% 57%}
+.still-life .banner-image {
+  width:72%; margin-left:auto; object-position:53% 48%;
+  mask-image:linear-gradient(90deg,transparent,#000 39%);
+}
+.still-life .banner-image.studio {object-position:52% 64%}
+.still-life .banner-image.reiki {object-position:47% 44%}
+.still-life .banner-image.chakra {object-position:44% 45%}
+.still-life .banner-image.study {object-position:46% 57%}
+.still-life .banner-image.astrology {object-position:62% 45%}
+.service-hero:has(.astrology),.service-hero:has(.spiritual-guidance) {--veil:19,20,40}
+.service-hero:has(.gemstones) {--veil:15,29,25}
+.service-hero:has(.study),.service-hero:has(.reiki) {--veil:42,17,20}
+.banner-copy {position:relative}
+.trail {display:flex;align-items:center;flex-wrap:wrap;gap:0 12px;font-size:13px;font-weight:500;line-height:1.45;color:#fff0df}
+.trail a {color:#fffaf2;display:inline-flex;align-items:center;min-height:40px}
+.trail span:not([aria-current]) {font-weight:400;color:#ecd3a7a8}
+.trail [aria-current] {color:var(--gold)}
+.banner-copy h1 {
+  color:#fffaf1; max-width:min(58vw,920px); font-size:clamp(72px,6.65vw,115px);
+  margin:clamp(18px,1.7vw,34px) 0 21px;line-height:.97;letter-spacing:-.042em;
+}
+.banner-copy h1 em {color:#f6d590; font-weight:500}
+.banner-copy p {max-width: min(42vw,580px); font-size:clamp(17px,1.3vw,21px);line-height:1.62;color:#fff9f0}
+.banner-copy .actions {margin-top:clamp(26px,2.25vw,38px)}
+.banner-copy .btn {min-height:54px}
+.banner-copy .secondary {background:rgba(25,6,10,.28);border-color:#fff9}
+.banner-copy .primary {background:#f4cf89}
+.banner-copy .primary .icon {width:23px;height:23px}
+
+/* Catalogues */
+.service-page .stitle h2,.service-page .split h2 {font-size:clamp(44px,4.1vw,65px)}
+.service-page .stitle h2 em,.service-page .essay h2 em,.service-page .faqs h2 em,.service-page .wash h2 em {color:#986033}
+.service-page .service-directory,.practice-directory .guide-section {padding-block:clamp(52px,4.7vw,76px) var(--feature-inset)}
+.service-page .service-directory {position:relative}
+.service-page .stitle {margin-bottom:clamp(30px,3.2vw,56px)}
+.service-page .stitle h2 {margin:0}
+.service-page .ornament {margin-bottom:12px}
+.service-page .ornament i {width:72px}
+.service-page .ornament svg {width:32px;height:32px}
+.service-page .main-section,.service-page .section:not(.services) {padding-block:var(--feature-inset)}
+.service-grid,.service-page .guides {
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,2.9vw,46px) clamp(20px,2.1vw,32px);
+}
+.service-card,.service-page .guide {
+  display:flex; flex-direction:column; background:#fffdf9; border-radius:6px; overflow:hidden;
+  box-shadow:inset 0 0 0 1px var(--edge),0 7px 24px #51251c08;
+  transition:box-shadow .18s ease;
+}
+.service-image {position:relative;aspect-ratio:1.8;overflow:hidden;background:var(--rose)}
+.service-card .service-image img,.guide .service-image img {
+  position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;border-radius:0;
+  object-position:66% 56%; transition:transform .45s var(--out)
+}
+.service-image .directory-image.studio {object-position:55% 68%}
+.service-page .service-caption {padding:clamp(20px,1.85vw,29px)}
+.service-title,.service-page .guide h3 {display:flex;align-items:center;justify-content:space-between;gap:10px}
+.service-page :is(.service-card,.guide) h3 {font-size:clamp(26px,2.05vw,34px);letter-spacing:-.027em}
+.service-page .service-caption .icon {color:var(--brass);width:21px;height:21px}
+.service-page .service-caption p {margin-top:11px;font-size:16px;line-height:1.58}
+.service-page .guide-section+.guide-section {margin-top:0}
+.practice-directory .guide-section:nth-child(2) {
+  background:linear-gradient(115deg,#f6ebe1,#f2e6e3);
+  padding-block:var(--feature-inset);
+}
+.guide-section:nth-child(2) .wrap {display:grid;grid-template-columns:.7fr 1.3fr;align-items:center;gap:42px}
+.guide-section:nth-child(2) .stitle{margin-bottom:0}
+.guide-section:nth-child(2) .guides {display:block}
+.guide-section:nth-child(2) .guide {display:grid;grid-template-columns:1fr 1fr;align-items:center}
+.guide-section:nth-child(2) .service-image {height:100%;width:100%;min-height:240px;aspect-ratio:auto}
+@media (min-width:1001px){
+ .guide-section:last-child .guides {grid-template-columns:repeat(6,minmax(0,1fr))}
+ .guide-section:last-child .guide {grid-column:span 2}
+ .guide-section:last-child .guide:nth-last-child(-n+2) {grid-column:span 3}
+ .guide-section:last-child .guide:nth-last-child(-n+2) .service-image {aspect-ratio:2.58}
+}
+@media (hover:hover) and (pointer:fine){
+ .service-page .trail a:hover {color:var(--gold)}
+ .service-page :is(.guide,.service-card):hover {box-shadow:inset 0 0 0 1px #be9366,0 10px 38px #44121b10}
+ .service-page :is(.guide,.service-card):hover .service-image img {transform:scale(1.036)}
+ .service-page .service-card:hover .icon {transform:translate(2px,-2px)}
+}
+/* Reading sections and planning notes */
+.service-page .section.split {gap:clamp(52px,7.8vw,128px)}
+.service-page .essay {grid-template-columns:1.22fr 1fr;align-items:center}
+.service-page .essay .kicker {font-size:11px;letter-spacing:.17em}
+.service-page .essay article p {font-size:17px;line-height:1.73;color:var(--body-copy)}
+.service-page .essay .notes {
+  position:relative;isolation:isolate;overflow:hidden;align-self:center;
+  padding:clamp(32px,3.1vw,52px);border:1px solid var(--edge);
+  background:linear-gradient(145deg,var(--parchment) 7%,#fff9ef 97%);border-radius:5px;
+}
+.service-page .essay .notes:after,.service-page .paper:before,.service-page .wash:before {
+  content:"";position:absolute;z-index:-1;pointer-events:none;aspect-ratio:1;
+  background:url('/mjs-universe/media/rangoli.svg') center center/contain no-repeat;
+}
+.service-page .essay .notes:after {
+  width:159px;height:165px;top:0;right:0;opacity:.32;
+  background-size:285px 285px;background-position:0 -120px;
+}
+.service-page .essay .notes h3 {font-size:clamp(30px,2.4vw,42px);margin-right:12px;max-width:15em}
+.service-page .essay .notes ul {padding-left:0;margin-top:22px;list-style:none}
+.service-page .essay .notes li {padding:15px 4px 15px 27px;position:relative;border-top:1px solid var(--edge);line-height:1.55}
+.service-page .essay .notes li:last-child {padding-bottom:0}
+.service-page .essay .notes li:before {
+  content:"";width:9px;height:9px;position:absolute;left:2px;top:23px;
+  transform:rotate(45deg);background:#aa7537;box-shadow:inset 0 0 0 2px var(--parchment);outline:1px solid #aa7537;
+}
+/* Dark feature panel */
+.service-page .paper,.service-page .wash {position:relative;isolation:isolate;overflow:hidden}
+.service-page .paper:not(:has(.contact)) {
+  color:var(--ivory);--line:#fbdbac43;
+  background:radial-gradient(ellipse at 90% 0%,#be855025,transparent 58%),linear-gradient(112deg,var(--mulberry),var(--garnet));
+}
+.service-page .paper:before {width:clamp(420px,52vw,850px);left:-19%;top:-27%;opacity:.13}
+.service-page .paper:not(:has(.contact)) :is(h2,h3) {color:#fff9ed}
+.service-page .paper:not(:has(.contact)) :is(h2 em,.kicker,.under,.ornament,.icon) {color:var(--gold)}
+.service-page .paper:not(:has(.contact)) p {color:#f7e9dc}
+.service-page .paper .steps li {border-color:#f9dda539}
+.service-page .paper .steps li:before {color:#f3cd8a}
+.service-page .paper .stitle {margin-bottom:clamp(35px,3.9vw,68px)}
+.service-page .paper .ornament i {background:linear-gradient(90deg,transparent,#f1cd86)}
+.service-page .columns {gap:clamp(24px,3.1vw,54px);counter-reset:item}
+.service-page .columns>div {position:relative;padding-top:36px;border-color:#f1cc8873}
+.service-page .columns>div:before {
+  counter-increment:item;content:counter(item,decimal-leading-zero);
+  display:inline-block;color:var(--gold);margin:0 0 14px;font:italic 500 27px/1 var(--display);
+}
+.service-page .columns>div:after {
+  position:absolute;top:-4px;left:1px;content:"";height:7px;width:7px;background:var(--gold);transform:rotate(45deg)
+}
+.service-page .columns p {line-height:1.68;margin-top:15px}
+.service-page .paper .questions summary {color:#fff9f1}
+.service-page .paper .questions details[open] summary {color:var(--gold)}
+.service-page .paper .questions details p {color:#f6e0ce}
+.service-page .faqs,.service-page .wash .split {grid-template-columns:.88fr 1.12fr}
+.service-page .faqs .kicker {font-size:11px}
+.service-page .faqs h2 {line-height:1.04}
+.service-page .wash {background:linear-gradient(112deg,var(--rose),var(--parchment) 73%)}
+.service-page .wash:before {width:clamp(350px,39vw,655px);left:-17%;bottom:-65%;opacity:.22;filter:saturate(.82)}
+.service-page .wash .split {align-items:center}
+.service-page .wash .lines {border-color:#af815b61}
+.service-page .wash .lines a {border-color:#af815b61;min-height:68px}
+.service-page .wash h2 {margin-bottom:0}
+@media (max-width:1050px){
+ .service-hero {min-height:495px}
+ .banner-copy h1 {font-size:clamp(61px,7.8vw,78px);max-width:61vw}
+ .banner-copy p {max-width:51vw}
+ .banner-art::after {background:linear-gradient(90deg,rgba(var(--veil),.89),rgba(var(--veil),.68) 43%,rgba(var(--veil),.06) 91%)}
+ .service-page .section.split {gap:44px}
+ .service-page .section.split.essay {grid-template-columns:1.1fr 1fr}
+ .service-page .service-caption {padding:20px 19px}
+ .service-page .essay .notes {padding:28px 24px}
+ .service-page .columns {grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:1000px) {
+ .service-grid,.service-page .guides {grid-template-columns:repeat(2,minmax(0,1fr))}
+ .service-page .guide-section:nth-child(2) .wrap {display:block}
+ .service-page .guide-section:nth-child(2) .stitle{margin-bottom:30px}
+ .guide-section:nth-child(2) .service-image {min-height:207px}
+ .guide-section:not(:nth-child(2)) .guide:last-child {grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;align-items:center}
+}
+@media(max-width:760px) {
+ .service-page {--feature-inset:54px}
+ .service-hero {
+   min-height:clamp(545px,73svh,646px);padding-block:230px 48px;align-items:end;
+ }
+ .service-page .banner-copy {margin-block:0}
+ .banner-art::before {height:145px;background:linear-gradient(180deg,#1e090ee6,#220e145c 62%,transparent)}
+ .banner-art::after {
+   background:linear-gradient(0deg,rgba(var(--veil),1) 0%,rgba(var(--veil),.96) 19%,rgba(var(--veil),.77) 42%,rgba(var(--veil),.34) 62%,transparent 82%);
+ }
+ .service-hero .banner-image {height:84%;width:100%;object-position:69% 48%;mask-image:linear-gradient(180deg,#000 55%,transparent 99%)}
+ .service-hero .banner-image.amethyst-still-life {object-position:81% 45%}
+ .service-hero .banner-image.remote-banner {height:62%;object-position:91% 54%}
+ .service-hero .banner-image.industry-banner {height:68%;object-position:76% 50%}
+ .service-hero .banner-image.showroom-banner {height:63%;object-position:77% center}
+ .service-hero .banner-image.living {height:65%;object-position:76% center}
+ .service-hero .banner-image.vastu-banner {height:54%;object-position:77% 78%;mask-image:linear-gradient(180deg,#000 70%,transparent)}
+ .service-hero .banner-image.studio {height:64%;object-position:56% 64%}
+ .service-hero .banner-image.reiki {object-position:54% 50%}
+ .service-hero .banner-image.study {object-position:43% 60%}
+ .service-hero .banner-image.chakra {object-position:43% center}
+ .service-hero .banner-image.spiritual-guidance {object-position:53% center}
+ .service-hero .banner-image.crystals {object-position:51% center}
+ .banner-copy .trail{font-size:12px;gap:0 9px;text-shadow:0 1px 3px rgba(24,7,12,.72)}
+ .banner-copy .trail [aria-current]{display:none}
+ .banner-copy .trail span:nth-last-child(2){display:none}
+ .banner-copy .trail a:only-of-type ~ span {display:inline}
+ .banner-copy h1 {max-width:590px;margin:10px 0 17px;font-size:clamp(49px,12.25vw,73px);line-height:.99}
+ .banner-copy p {font-size:16px;line-height:1.55;max-width:490px}
+ .banner-copy .actions {margin-top:24px}
+ .banner-copy .btn {min-height:50px}
+ .service-page .stitle h2,.service-page .split h2 {font-size:clamp(40px,8.1vw,52px)}
+ .service-page .section.split,.service-page .section.split.essay,.service-page .columns {grid-template-columns:minmax(0,1fr);gap:32px}
+ .service-page .essay article p {font-size:16px}
+ .service-page .columns>div {padding:21px 0 0 47px}
+ .service-page .columns>div:before {position:absolute;top:24px;left:0;font-size:23px}
+ .service-page .columns>div:after {display:none}
+ .service-page .columns p {margin-top:9px}
+ .service-page .columns {gap:24px}
+ .service-page .paper:before {left:-58%;top:-8%}
+ .service-page .faqs {gap:22px!important}
+ .service-page .faqs h2 {margin-bottom:0}
+ .service-page .wash .lines a {font-size:24px;min-height:60px}
+ .service-page .wash:before {bottom:-27%;left:-50%}
+ .service-page summary {font-size:16px;gap:15px}
+ .service-page .service-directory,.practice-directory .guide-section {padding-block:42px 54px}
+ .service-grid,.service-page .guides {gap:20px}
+ .service-page .ornament {margin-bottom:10px}
+}
+@media(max-width:640px){
+ .service-page .service-grid,.service-page .guides {grid-template-columns:minmax(0,1fr)}
+ .service-page .guide-section .guide {display:flex!important}
+ .service-page .guide .service-image {min-height:0;aspect-ratio:1.85}
+ .service-page .service-caption {padding:20px 21px 24px}
+ .service-page .service-caption p {font-size:15px;margin-top:8px}
+ .service-page :is(.service-card,.guide) h3 {font-size:29px}
+ .service-page .service-image {aspect-ratio:1.85}
+}
+@media(max-width:370px){
+ .service-hero {padding-block:220px 36px}
+ .service-hero .banner-image.vastu-banner {height:46%}
+ .service-hero .banner-image.remote-banner {height:55%}
+ .banner-copy h1 {font-size:44px}
+}
+@media(prefers-reduced-motion:reduce){
+ .service-page .service-card:hover .service-image img,.service-page .guide:hover .service-image img {transform:none}
+}
