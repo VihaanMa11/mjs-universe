@@ -88,7 +88,7 @@
   }));
   const scenes=$$('.scene');
   if(!scenes.length) return;
-  const photos=['Courtyard with a sunlit tree and still water','Warm light in a living room','Brass compass on an architectural plan'];
+  const captions = $$('.lead [data-slide]');
   // Decode off-screen slides while the first one is displayed. If a
   // responsive file fails, retry at the other size before changing frames.
   async function prepareScene(img) {
@@ -162,11 +162,14 @@
       img.classList.toggle('outgoing',i===previous && previous!==index);
       img.classList.toggle('on',i===index);
     });
+    // Commit the copy and image together, only after the selected photo decodes.
+    captions.forEach(el=>el.setAttribute('aria-hidden',String(Number(el.dataset.slide)!==index)));
     $('.counter b').textContent=String(index+1).padStart(2,'0');
     $('.counter i').style.setProperty('--offset',index*100+'%');
     const info = $('#scene-info');
     info.setAttribute('aria-live',automatic ? 'off' : 'polite');
-    info.textContent=photos[index]+', '+(index+1)+' of '+scenes.length;
+    info.textContent=automatic ? '' : 'Slide '+(index+1)+' of '+scenes.length+'. '+
+      captions.filter(el=>Number(el.dataset.slide)===index).map(el=>el.textContent).join(' ');
     schedule();
   }
   $$('[data-shift]').forEach(btn=>btn.addEventListener('click',()=>slide(Number(btn.dataset.shift))));

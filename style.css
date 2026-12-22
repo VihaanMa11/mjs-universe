@@ -106,6 +106,11 @@ footer:before{opacity:.42}
 .kicker,.explore{display:flex;align-items:center;gap:15px;font-size:12px;font-weight:650;line-height:1.5;letter-spacing:.16em;text-transform:uppercase;color:var(--brass)}
 .kicker i,.ornament i{height:1px;width:44px;position:relative;background:currentColor}
 .kicker i:after,.ornament i:after{content:"";position:absolute;width:6px;height:6px;right:0;top:50%;transform:translateY(-50%) rotate(45deg);background:currentColor}
+/* Shared tracks reserve enough room for each caption so the actions stay still. */
+.slide-stack{display:grid;grid-template-columns:minmax(0,1fr)}
+.slide-stack>[data-slide]{grid-area:1/1}
+.slide-stack>[aria-hidden=true]{visibility:hidden;opacity:0;transition:opacity .16s ease-in,visibility 0s .16s}
+.slide-stack>[aria-hidden=false]{visibility:visible;opacity:1;transition:opacity .38s ease-out .16s}
 .lead .kicker,.healing-pane .kicker{color:var(--gold)}
 .lead .kicker{letter-spacing:.21em;font-size:clamp(12px,.96vw,15px)}
 .lead h1{margin:23px 0;color:#fff;font-size:clamp(84px,7.23vw,136px);line-height:.94;letter-spacing:-.041em;font-weight:500}
@@ -409,7 +414,7 @@ footer{background:radial-gradient(ellipse at 16% 36%,#15315696,transparent 56%),
 @media(max-height:360px) and (orientation:landscape){
  .lead h1{font-size:clamp(30px,6vw,42px)}
  .lead h1 br{display:none}
- .lead h1 em:before{content:" "}
+
  .lead .actions{margin-top:10px}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}button:active,.btn:active,.svc:active{transform:none}}
