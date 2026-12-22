@@ -120,9 +120,6 @@ footer:before{opacity:.42}
 .controls,.counter{display:flex;align-items:center;gap:10px}
 .controls button{width:46px;height:46px;border-radius:100%;border:1px solid #fff9;display:grid;place-items:center;color:white;background:#05162e4d}
 .controls button svg{width:22px;height:22px}
-.controls .rotation svg{width:18px;height:18px}
-.rotation .play,.rotation.paused .pause{display:none}
-.rotation.paused .play{display:block}
 @media(max-width:440px){.controls .counter{display:none}}
 @media(max-width:350px){.hbase .controls{gap:4px}}
 .counter{font-size:13px;font-variant-numeric:tabular-nums;letter-spacing:.07em;font-weight:500;color:#fffc;margin-right:12px}

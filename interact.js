@@ -109,27 +109,16 @@
   let target = 0;
   let request = 0;
   const intervalMs = 5000;
-  const rotation = $('.rotation');
-  let paused = reduce.matches;
   let inView = true;
   let timer;
   function canRotate() {
-    return !paused && !document.hidden && inView && !menuOpen;
+    return !reduce.matches && !document.hidden && inView && !menuOpen;
   }
   function schedule() {
     clearTimeout(timer);
     if (canRotate()) timer = setTimeout(() => slide(1, true),intervalMs);
   }
-  function setPaused(value) {
-    paused = value;
-    const label = paused ? 'Play slideshow' : 'Pause slideshow';
-    rotation.classList.toggle('paused',paused);
-    rotation.setAttribute('aria-label',label);
-    rotation.title = label;
-    schedule();
-  }
-  rotation.addEventListener('click',()=>setPaused(!paused));
-  reduce.addEventListener('change',()=>setPaused(reduce.matches));
+  reduce.addEventListener('change',schedule);
   document.addEventListener('visibilitychange',schedule);
   first.addEventListener('transitionend',event=>{
     if (event.target.matches('.scene.on')) {
@@ -142,7 +131,7 @@
     schedule();
   }).observe(first);
   onMenuChange = schedule;
-  setPaused(paused);
+  schedule();
 
   async function slide(diff, automatic=false) {
     clearTimeout(timer);
