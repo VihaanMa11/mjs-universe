@@ -164,6 +164,8 @@
     });
     // Commit the copy and image together, only after the selected photo decodes.
     captions.forEach(el=>el.setAttribute('aria-hidden',String(Number(el.dataset.slide)!==index)));
+    const enquiry = $('.lead [data-whatsapp][aria-hidden=false]');
+    if (enquiry) $('.lead .actions .primary').href = enquiry.dataset.whatsapp;
     $('.counter b').textContent=String(index+1).padStart(2,'0');
     $('.counter i').style.setProperty('--offset',index*100+'%');
     const info = $('#scene-info');

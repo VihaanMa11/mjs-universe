@@ -99,6 +99,7 @@ footer:before{opacity:.42}
 .scene.outgoing{animation:hold-frame .9s}
 @keyframes hold-frame{from,to{opacity:1}}
 .scene.living{object-position:72% center}
+.scene.healing-lotus{object-position:68% 40%}
 .scene.on{opacity:1;z-index:1}
 .gallery:after{content:'';background:linear-gradient(90deg,rgba(2,12,30,.92),rgba(5,21,46,.76) 25%,rgba(7,25,52,.46) 44%,transparent 68%),linear-gradient(0deg,rgba(1,11,28,.76),transparent 22%)}
 .hframe{position:relative;display:flex;align-items:center;min-height:100vh;min-height:100dvh;padding-block:calc(var(--head) + 40px) calc(102px + env(safe-area-inset-bottom))}
@@ -115,7 +116,7 @@ footer:before{opacity:.42}
 .lead .kicker{letter-spacing:.21em;font-size:clamp(12px,.96vw,15px)}
 .lead h1{margin:23px 0;color:#fff;font-size:clamp(84px,7.23vw,136px);line-height:.94;letter-spacing:-.041em;font-weight:500}
 .lead h1 em{color:var(--gold);letter-spacing:-.045em}
-.lead p{max-width:clamp(446px,35.7vw,575px);font-size:clamp(17px,1.28vw,22px);line-height:1.62;color:#f3f7ff;letter-spacing:.002em}
+.lead p{max-width:clamp(446px,35.7vw,575px);font-size:clamp(17px,1.28vw,22px);line-height:1.62;color:#f3f7ff;letter-spacing:.002em;text-wrap:balance}
 .lead .actions{margin-top:32px}
 .lead .btn{min-height:56px;padding-inline:27px;font-size:16px}
 .lead .secondary{min-width:150px}
@@ -320,7 +321,7 @@ footer{background:radial-gradient(ellipse at 16% 36%,#15315696,transparent 56%),
  .foot-brand address{max-width:325px;margin:auto}
  .gallery:after{background:linear-gradient(0deg,#020c1efc 0%,#061632ed 30%,#081b36bc 49%,#06163229 79%,#06163212 100%)}
  .scene{object-position:75% 35%}
- .scene.compass{object-position:64% 45%}
+ .scene.healing-lotus{object-position:76% 40%}
  .hframe{padding-block:calc(var(--head) + 28px) calc(clamp(91px,13dvh,136px) + env(safe-area-inset-bottom));align-items:end}
  .gallery:before{height:calc(var(--head) + 90px)}
  .scene.living{object-position:74% 50%}
@@ -388,6 +389,9 @@ footer{background:radial-gradient(ellipse at 16% 36%,#15315696,transparent 56%),
 }
 @media(min-width:761px) and (max-aspect-ratio:6/5){
  .gallery:after{background:linear-gradient(90deg,#020d20e6,#071e40ac 44%,transparent 82%),linear-gradient(0deg,#041329d6,transparent 21%)}
+}
+@media(max-height:700px) and (orientation:portrait){
+ .gallery:after{background:linear-gradient(0deg,#020c1efc,#061632ed 260px,#081b36bf 390px,#06163229 480px,transparent)}
 }
 @media(min-width:761px) and (max-height:710px){
  .hframe{padding-block:calc(var(--head) + 22px) 88px}
