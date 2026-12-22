@@ -142,7 +142,12 @@ footer:before{opacity:.42}
 .feature,.split,.subhero>.wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
 .feature{background:radial-gradient(ellipse at 82% 0%,#153d69,transparent 65%),var(--deep);color:#f8faff}
 .feature-pic{position:relative;min-height:440px}
-.feature-pic img{object-position:65% 50%;height:100%;position:absolute}
+.feature-pic img{object-position:50% 21%;height:100%;position:absolute}
+.feature-pic:has(.dr-minakkshi-jain){min-height:min(42vw,840px)}
+.feature:has(.dr-minakkshi-jain){align-items:stretch}
+.feature:has(.dr-minakkshi-jain) .feature-copy{align-self:center}
+.cover:has(.dr-minakkshi-jain){aspect-ratio:1.04;height:auto;width:100%;align-self:center}
+.cover .dr-minakkshi-jain{object-position:50% 25%}
 .feature-copy{padding:clamp(60px,7vw,130px) max(7vw,calc(50vw - 650px)) clamp(60px,7vw,130px) 7vw}
 .feature h2,.feature .under,.healing-pane h2{color:var(--white)}
 .feature .kicker,.feature h2 em,.healing-pane h2 em{color:var(--gold)}
@@ -335,7 +340,7 @@ footer{background:radial-gradient(ellipse at 16% 36%,#15315696,transparent 56%),
  .section:not(.services){padding-block:55px}
  .split,.feature,.subhero>.wrap,.columns{grid-template-columns:minmax(0,1fr);gap:32px}
  .split h2,.feature h2{margin-bottom:16px}
- .feature{gap:0}.feature-pic{min-height:0;aspect-ratio:1.5}
+ .feature{gap:0}.feature-pic{min-height:0;aspect-ratio:1.12}
  .feature-copy{padding:45px 6vw 55px}
  .feature-copy p,.split>div>p,.split article p{font-size:16px}
  .photo-arch{min-height:0;aspect-ratio:1.2}

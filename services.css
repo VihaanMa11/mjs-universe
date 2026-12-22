@@ -55,8 +55,9 @@
 .still-life .banner-image.reiki {object-position:47% 44%}
 .still-life .banner-image.chakra {object-position:44% 45%}
 .still-life .banner-image.study {object-position:46% 57%}
-.still-life .banner-image.astrology {object-position:62% 45%}
-.service-hero:has(.astrology),.service-hero:has(.spiritual-guidance) {--veil:5,14,36}
+.still-life .banner-image.signature-experts {object-position:65% 52%}
+.still-life .banner-image.money-reiki {object-position:60% 50%}
+.service-hero:has(.money-reiki),.service-hero:has(.spiritual-guidance) {--veil:5,14,36}
 .service-hero:has(.gemstones) {--veil:1,20,36}
 .service-hero:has(.study),.service-hero:has(.reiki) {--veil:3,16,35}
 .banner-copy {position:relative}
@@ -117,6 +118,8 @@
 .guide-section:nth-child(2) .guide {display:grid;grid-template-columns:1fr 1fr;align-items:center}
 .guide-section:nth-child(2) .service-image {height:100%;width:100%;min-height:240px;aspect-ratio:auto}
 @media (min-width:1001px){
+ .guide-section:first-child .guides {grid-template-columns:repeat(2,minmax(0,1fr))}
+ .guide-section:first-child .service-image {aspect-ratio:2.5}
  .guide-section:last-child .guides {grid-template-columns:repeat(6,minmax(0,1fr))}
  .guide-section:last-child .guide {grid-column:span 2}
  .guide-section:last-child .guide:nth-last-child(-n+2) {grid-column:span 3}
@@ -210,7 +213,7 @@
  .service-page .guide-section:nth-child(2) .wrap {display:block}
  .service-page .guide-section:nth-child(2) .stitle{margin-bottom:30px}
  .guide-section:nth-child(2) .service-image {min-height:207px}
- .guide-section:not(:nth-child(2)) .guide:last-child {grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;align-items:center}
+ .guide-section:last-child .guide:last-child {grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;align-items:center}
 }
 @media(max-width:760px) {
  .service-page {--feature-inset:54px}
@@ -231,6 +234,8 @@
  .service-hero .banner-image.vastu-banner {height:54%;object-position:77% 78%;mask-image:linear-gradient(180deg,#000 70%,transparent)}
  .service-hero .banner-image.studio {height:64%;object-position:56% 64%}
  .service-hero .banner-image.reiki {object-position:54% 50%}
+ .service-hero .banner-image.signature-experts {height:65%;object-position:66% 55%}
+ .service-hero .banner-image.money-reiki {height:67%;object-position:69% 52%}
  .service-hero .banner-image.study {object-position:43% 60%}
  .service-hero .banner-image.chakra {object-position:43% center}
  .service-hero .banner-image.spiritual-guidance {object-position:53% center}
