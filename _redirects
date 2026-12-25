@@ -1,0 +1,7 @@
+/fees-and-process /process/ 301
+/fees-and-process/ /process/ 301
+/practices/astrology /spiritual-healing/ 301
+/practices/astrology.html /spiritual-healing/ 301
+/practices/vastu-consultation /vastu-services/ 301
+/practices/vastu-consultation.html /vastu-services/ 301
+/mjs-universe/* /:splat 301

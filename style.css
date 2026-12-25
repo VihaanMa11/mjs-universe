@@ -1,6 +1,6 @@
-@font-face{font-family:Cormorant;src:url('/mjs-universe/media/fonts/cormorant.woff2') format('woff2');font-weight:300 700;font-display:swap}
-@font-face{font-family:Cormorant;src:url('/mjs-universe/media/fonts/cormorant-italic.woff2') format('woff2');font-weight:300 700;font-style:italic;font-display:swap}
-@font-face{font-family:DM;src:url('/mjs-universe/media/fonts/dm-sans.woff2') format('woff2');font-weight:100 1000;font-display:swap}
+@font-face{font-family:Cormorant;src:url('./media/fonts/cormorant.woff2') format('woff2');font-weight:300 700;font-display:swap}
+@font-face{font-family:Cormorant;src:url('./media/fonts/cormorant-italic.woff2') format('woff2');font-weight:300 700;font-style:italic;font-display:swap}
+@font-face{font-family:DM;src:url('./media/fonts/dm-sans.woff2') format('woff2');font-weight:100 1000;font-display:swap}
 :root{
  --white:#fff;--paper:#eff4fa;--deep:#040f22;--navy:#0b2444;--ocean:#1a4877;--ink:#11233d;--soft:#455772;
  --brass:#875d22;--gold:#f1cf92;--line:#cedae7;--body:DM,Arial,sans-serif;--display:Cormorant,Georgia,serif;
@@ -79,14 +79,14 @@ html.landing{scroll-padding-top:var(--head)}
 .branch.open .drop{opacity:1;visibility:visible;transform:none;transition-duration:.19s}
 .droplist{border-radius:14px;padding:11px;background:var(--white);border:1px solid #09244916;box-shadow:0 16px 56px #00102a29;overflow:auto;max-height:calc(100svh - var(--head) - 30px)}
 .droplist>a{display:flex;border-radius:7px;align-items:center;padding:7px 16px;min-height:44px}
-.branch:not(:last-child) .droplist a[href="/mjs-universe/vastu-services/"],.droplist a[href="/mjs-universe/spiritual-healing/"]{color:var(--navy);font-weight:650;border-bottom:1px solid var(--line);margin-bottom:6px}
+.branch:not(:last-child) .droplist a[href$="/vastu-services/"],.droplist a[href$="/spiritual-healing/"]{color:var(--navy);font-weight:650;border-bottom:1px solid var(--line);margin-bottom:6px}
 .toggle,.header-tel,.navextra,.scrim{display:none}
 .nav-contact{min-height:46px;padding:11px 21px;gap:14px}
 .nav-contact .icon{width:18px}
 .hero{position:relative;isolation:isolate;background:var(--deep);color:white}
 .hero:after,.service-hero:after,.feature:before,footer:before{
  content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;
- background:url('/mjs-universe/media/starlight.svg') repeat 0 0/730px auto;opacity:.55
+ background:url('./media/starlight.svg') repeat 0 0/730px auto;opacity:.55
 }
 .hero:after,.service-hero:after{mask-image:linear-gradient(90deg,#000,transparent 68%)}
 .feature,footer{isolation:isolate;position:relative}
@@ -190,7 +190,7 @@ footer{background:radial-gradient(ellipse at 16% 36%,#15315696,transparent 56%),
 .endcap{padding:64px 0;border-bottom:1px solid #eac48444}
 .endcap h2{color:var(--white);font-size:clamp(42px,4vw,68px)}
 .endcap h2 em{color:var(--gold)}.endcap p{margin-top:12px;color:#d8e4f6}
-.footcols{display:grid;grid-template-columns:1.5fr .85fr .8fr 1.22fr;gap:clamp(24px,4vw,72px);padding-block:56px;color:#cddbee;font-size:15px}
+.footcols{display:grid;grid-template-columns:1.35fr .8fr 1fr;gap:clamp(24px,4vw,72px);padding-block:56px;color:#cddbee;font-size:15px}
 .footer-logo{display:block;width:min(224px,100%);margin:-24px 0 16px}
 .footer-logo img{height:auto;object-fit:contain}
 .footcols .under{color:var(--gold);margin-top:12px}
@@ -262,7 +262,7 @@ footer{background:radial-gradient(ellipse at 16% 36%,#15315696,transparent 56%),
 }
 @media(max-width:1200px){
  :root{--gutter:4vw}.navlinks{gap:1.45vw}
- .footcols{grid-template-columns:1.4fr .8fr .7fr 1.5fr;gap:28px}
+ .footcols{grid-template-columns:1.35fr .8fr 1.15fr;gap:28px}
  .wrap{width:88%}
  .lead p{max-width:420px}
 }
@@ -294,7 +294,7 @@ footer{background:radial-gradient(ellipse at 16% 36%,#15315696,transparent 56%),
  .navextra .actions{margin-top:24px}
  .drop{position:static;display:none;transform:none;transition:none;max-width:none;padding:0;width:100%}.branch.open .drop{display:block}
  .droplist{max-height:none;background:var(--paper);padding:6px;border-radius:0;box-shadow:none;border:0}
- .footcols{grid-template-columns:1fr 1fr;gap:32px 80px}
+ .footcols{grid-template-columns:1.2fr .8fr 1fr;gap:28px}
  .footer-logo{width:200px;margin-top:-14px}
  .endcap{flex-wrap:wrap}
  .split,.subhero>.wrap{gap:5vw}
@@ -353,8 +353,8 @@ footer{background:radial-gradient(ellipse at 16% 36%,#15315696,transparent 56%),
  .steps li{padding-left:51px}.steps li:before{font-size:30px}
  .healing-pane:before{background:#03152cbe}
  .faqs h2{margin:0}
- .footcols{gap:20px 25px;padding-block:34px;grid-template-columns:1.1fr .9fr}
- .footcols>div:first-child,.footcols>div:last-child{grid-column:1/-1}
+ .footcols{gap:24px;padding-block:34px;grid-template-columns:1fr}
+ .footcols>div:nth-child(2){display:grid;grid-template-columns:1fr 1fr;gap:0 16px}.footcols>div:nth-child(2) h3{grid-column:1/-1}
  .footcols h3{margin-bottom:4px}
  .endcap{padding-block:46px}
  .footline{font-size:13px;gap:5px 20px;flex-wrap:wrap;padding-bottom:max(24px,env(safe-area-inset-bottom))}

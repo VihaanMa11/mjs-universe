@@ -143,7 +143,7 @@
 }
 .service-page .essay .notes:after,.service-page .paper:before,.service-page .wash:before {
   content:"";position:absolute;z-index:-1;pointer-events:none;aspect-ratio:1;
-  background:url('/mjs-universe/media/rangoli.svg') center center/contain no-repeat;
+  background:url('./media/rangoli.svg') center center/contain no-repeat;
 }
 .service-page .essay .notes:after {
   width:159px;height:165px;top:0;right:0;opacity:.32;
@@ -165,7 +165,7 @@
 }
 .service-page .paper:not(:has(.contact)):after {
   content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.45;
-  background:url('/mjs-universe/media/starlight.svg') repeat 95% 0/730px auto;
+  background:url('./media/starlight.svg') repeat 95% 0/730px auto;
 }
 .service-page .paper:before {width:clamp(420px,52vw,850px);left:-19%;top:-27%;opacity:.13}
 .service-page .paper:not(:has(.contact)) :is(h2,h3) {color:#fff}
